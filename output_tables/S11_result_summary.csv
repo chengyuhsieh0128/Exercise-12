@@ -1,0 +1,6 @@
+﻿dataset,s2_image_count,cloud_min_pct,cloud_mean_pct,cloud_max_pct,pre_mean_ndvi_mean,post_mean_ndvi_mean,pre_mean_ndvi_min,post_mean_ndvi_min,pre_mean_ndvi_spread,post_mean_ndvi_spread,s1_image_count,valid_s1_vv_observations,high_confidence_area_km2
+Sentinel-2 collection,143.0,0.029725,20.682435125874125,39.547673,,,,,,,,,
+Broad Hualien monthly NDVI,,,,,0.692203714860632,0.6777816682873086,-0.7328458804151287,-0.735927140712738,1.721149407003237,1.7285128116607666,,,
+Taroko monthly NDVI,,,,,0.48585172928916603,0.4791351662410733,-0.9552248254114267,-0.9573797324429387,1.953359060141505,1.9573797324429387,,,
+Sentinel-1 VV collection,,,,,,,,,,,146.0,146.0,
+Cross-sensor high-confidence damage,,,,,,,,,,,,,0.8122258708216632

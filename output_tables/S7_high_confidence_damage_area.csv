@@ -1,0 +1,2 @@
+﻿aoi,event,event_date,ndvi_threshold,sar_threshold,high_confidence_area_km2
+Broad Hualien AOI,2024 Hualien Earthquake,2024-04-03,delta_NDVI_EQ < -0.15,abs(delta_VV) > 2 dB,0.8122258708216632

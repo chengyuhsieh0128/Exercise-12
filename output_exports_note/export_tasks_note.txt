@@ -1,0 +1,14 @@
+Week13 Google Earth Engine export task note
+
+Google Drive folder = GEE_Exports
+GeoTIFF files are exported to Google Drive, not downloaded directly to this local folder.
+All four Earth Engine export tasks were checked after execution and reported COMPLETED.
+Please still open Google Drive and confirm that the GeoTIFF files are visible in GEE_Exports.
+
+Export tasks submitted by the completed notebook:
+- Hualien_Delta_NDVI_EQ | prefix=hualien_delta_ndvi_eq | task_id=Q37NIKJJVKI4AELDNBK5GFEO | latest checked state=COMPLETED
+- Hualien_Post_EQ_NDVI | prefix=hualien_post_eq_ndvi | task_id=XCBP5XP7VUCQDEHX3LUYUKM2 | latest checked state=COMPLETED
+- Hualien_Delta_VV | prefix=hualien_delta_vv | task_id=O6FBC27XRT42YDIJZUUGIT2Y | latest checked state=COMPLETED
+- Hualien_High_Confidence_Damage | prefix=hualien_high_confidence_damage | task_id=7XZPSH5HDDC32FCH7YDOY47R | latest checked state=COMPLETED
+
+If a file is not visible in Drive, refresh Google Drive or check Earth Engine Tasks for the final export destination.

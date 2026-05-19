@@ -1,0 +1,19 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.tmp
+*.log
+
+# Large local raster exports should stay in Google Drive unless explicitly requested.
+*.tif
+*.tiff
+*.aux.xml
+*.ovr
+
+# Local credentials must never be committed.
+credentials
+*.json
+*.key
+*.pem
